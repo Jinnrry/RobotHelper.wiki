@@ -1,6 +1,7 @@
 ### 准备工作：
 
-1、手机安装好xposed框架
+~~1、手机安装好xposed框架~~
+
 
 2、安装RobotHelper.apk
 
